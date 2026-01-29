@@ -1,0 +1,16 @@
+package com.assembleia.api.pauta.api;
+
+import io.swagger.v3.oas.annotations.media.Schema;
+import java.time.OffsetDateTime;
+
+public record PautaResponse(
+        @Schema(example = "1")
+        Long id,
+        @Schema(example = "Aprovacao de orcamento 2026")
+        String titulo,
+        @Schema(example = "Votacao para aprovar o orcamento anual")
+        String descricao,
+        @Schema(example = "2026-01-29T10:15:30Z")
+        OffsetDateTime criadaEm
+) {
+}
